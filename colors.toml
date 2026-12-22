@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Molten: real lava at night. Glowing orange over true black for OLED, with
+# cooled-basalt greys and very little blue light.
+accent = "#ff6a1f"
+selection = "#33140a"
+muted = "#665048"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#120a07"
+
+foreground = "#e6d5c8"
+dark_foreground = "#9a857a"
+light_foreground = "#f0e3d8"
+bright_foreground = "#fff4ea"
+
+red = "#f04a2c"
+yellow = "#ffb938"
+orange = "#ff7a2a"
+green = "#a8a860"
+cyan = "#8fb0a4"
+blue = "#8c9cb8"
+magenta = "#d0788a"
+brown = "#9c6444"
+
+bright_red = "#ff7050"
+bright_yellow = "#ffd470"
+bright_green = "#c6c680"
+bright_cyan = "#b0ccc2"
+bright_blue = "#aebbd2"
+bright_magenta = "#e89cac"
